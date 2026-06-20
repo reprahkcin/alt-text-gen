@@ -1,0 +1,16 @@
+{
+  "name": "alt-text-gen",
+  "version": "1.0.0",
+  "description": "Batch-generate WCAG-oriented image alt text with a local Ollama vision model (qwen2.5vl).",
+  "type": "module",
+  "bin": {
+    "alt-text-gen": "generate-alt-text.mjs"
+  },
+  "scripts": {
+    "start": "node generate-alt-text.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

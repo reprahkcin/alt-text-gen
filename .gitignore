@@ -1,0 +1,9 @@
+node_modules/
+*.log
+
+# Generated output (uncomment if you don't want results committed)
+# alt-text.json
+
+# Test fixtures (local only)
+testdata/
+testdata-alt*.json
