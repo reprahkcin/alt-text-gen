@@ -1,0 +1,14 @@
+[
+  {
+    "path": "Lab 3 - Female Microanatomy/1 Ovary/1 Ovary-10X.jpg",
+    "filename": "1 Ovary-10X.jpg",
+    "parent_folders": [
+      "Lab 3 - Female Microanatomy",
+      "1 Ovary"
+    ],
+    "alt_text": null,
+    "error": "Ollama 400: {\"error\":\"{\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"request (4233 tokens) exceeds the available context size (4096 tokens), try increasing it\\\",\\\"type\\\":\\\"exceed_context_size_error\\\",\\\"n_prompt_tokens\\\":4233,\\\"n_ctx\\\":4096}}\"}",
+    "model": "qwen2.5vl:3b",
+    "generated_at": "2026-06-20T00:40:01.427Z"
+  }
+]
